@@ -1,0 +1,30 @@
+title: Steven Cunnington
+tagline: Cosmologist
+description: Steven Cunnington is a cosmologist at the University of Sussex, mapping the cosmic web with radio telescopes.
+url: https://stevencunnington.com
+baseurl: ""
+email: cunningtonsteve@gmail.com
+map_url: https://maps.app.goo.gl/9ewXrWbhWUBXEEh29
+markdown: kramdown
+exclude: [README.md, .DS_Store]
+
+# Pages in the top menu and sidebar, in order
+nav:
+  - { title: Home, url: / }
+  - { title: About Me, url: /aboutme/ }
+  - title: Research
+    url: /research/
+    children:
+      - { title: Cosmology, url: /research/cosmology/ }
+      - { title: Large-scale structure, url: /research/large-scale-structure/ }
+      - { title: Intensity mapping, url: /research/intensity-mapping/ }
+      - { title: SKAO & MeerKAT, url: /research/skao-meerkat/ }
+  - { title: Papers, url: /papers/ }
+  - { title: Thesis, url: /thesis/ }
+  - { title: Talks, url: /talks/ }
+  - { title: CV, url: /cv/ }
+  - { title: Contact, url: /contact/ }
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }

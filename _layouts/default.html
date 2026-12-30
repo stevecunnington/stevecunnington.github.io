@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }} – {{ site.tagline }}{% else %}{{ page.title | escape }} – {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{{ page.title | escape }} – {{ site.title }}">
+  <meta property="og:description" content="{{ site.description | escape }}">
+  <meta property="og:image" content="{{ '/images/portrait.jpg' | absolute_url }}">
+  <link rel="icon" href="{{ '/images/icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="header">
+    <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+    <p class="site-description">{{ site.tagline }}</p>
+  </header>
+  <div class="navigation">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">☰ Menu</button>
+    <nav id="menu" class="inner" aria-label="Main">
+      {% include pages.html subpages=true %}
+    </nav>
+  </div>
+  <div class="wrapper inner">
+    <main id="content">
+      <header class="post-header"><h1>{{ page.title | escape }}</h1></header>
+      {% if page.banner %}<img class="banner" src="{{ page.banner | prepend: '/images/' | relative_url }}" alt="{{ page.banner_alt | escape }}"{% if page.banner_credit %} title="{{ page.banner_credit | escape }}"{% endif %}>{% endif %}
+      <div class="post-content">
+{{ content }}
+      </div>
+    </main>
+    <aside class="sidebar">
+      <div class="widget"><img src="{{ '/images/portrait.jpg' | relative_url }}" alt="Steven Cunnington" width="842" height="900"></div>
+      <nav class="widget" aria-label="Pages">
+        <h2>Pages</h2>
+        {% include pages.html %}
+      </nav>
+    </aside>
+  </div>
+  <footer class="footer">
+    <div class="inner">
+      <a class="logo" href="https://www.sussex.ac.uk/research/centres/astronomy/"><img src="{{ '/images/university-of-sussex.png' | relative_url }}" alt="University of Sussex" width="477" height="480"></a>
+      <address>
+        <a href="{{ site.map_url }}">Astronomy Centre,<br>University of Sussex,<br>Pevensey III Building,<br>Falmer,<br>Brighton,<br>BN1 9QH, UK</a>
+        <p>Phone (UK): +44 (0)1273 678195</p>
+        <p><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      </address>
+      <a class="logo" href="https://royalsociety.org/"><img src="{{ '/images/royal-society.png' | relative_url }}" alt="The Royal Society" width="480" height="480"></a>
+    </div>
+  </footer>
+  <script>
+    // Links to other websites and PDFs open in a new tab; links within this site don't
+    document.querySelectorAll('a[href]').forEach(function (a) {
+      if (/^https?:$/.test(a.protocol) && !a.hasAttribute('download') && (a.host !== location.host || /\.pdf$/i.test(a.pathname))) {
+        a.target = '_blank';
+        a.rel = 'noopener';
+      }
+    });
+    document.querySelectorAll('[aria-controls]').forEach(function (b) {
+      var t = document.getElementById(b.getAttribute('aria-controls'));
+      b.addEventListener('click', function () {
+        var open = b.getAttribute('aria-expanded') !== 'true';
+        b.setAttribute('aria-expanded', open);
+        t.classList.toggle('open', open);
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+# Newest first. To add a paper, copy these two lines to the top of the list.
+# The numbering is worked out automatically.
+
+- title: "Mitigating oscillatory systematics in MeerKLASS L-band HI intensity maps"
+  arxiv: "2611.13033"
+
+- title: "Towards constraining cosmology with HI–galaxy cross-correlations from MeerKLASS"
+  arxiv: "2610.38733"
+
+- title: "Cosmological Inference with Gravitational-Wave Dark Sirens and 21-cm Intensity Mapping: Forecasts for LIGO-Virgo-KAGRA with MeerKAT and SKAO"
+  arxiv: "2610.31081"
+
+- title: "Detecting redshift space distortions with forthcoming 21cm intensity maps from MeerKLASS"
+  arxiv: "2610.13393"
+
+- title: "HI intensity mapping with MeerKAT: A measurement of the 21-cm auto-spectrum on cosmological scales"
+  arxiv: "2610.12158"
+
+- title: "Beyond ΛCDM with the SKA Observatory — II: Unveiling the Secrets of the Early Universe"
+  arxiv: "2607.08593"
+
+- title: "Cosmology with HI Intensity Mapping"
+  arxiv: "2607.03259"
+
+- title: "meer21cm: an Analysis Pipeline and Comprehensive Toolkit for HI Intensity Mapping"
+  arxiv: "2607.01864"
+
+- title: "Cosmology with Intensity Mapping via Statistics Beyond the Power Spectrum in the SKAO Era"
+  arxiv: "2606.30200"
+
+- title: "Methodological Frontiers in 21-cm Intensity Mapping: the Treatment of Systematics and Foreground Contamination"
+  arxiv: "2606.27244"
+
+- title: "Single-dish HI Intensity Mapping with the SKAO: Precursor Progress with MeerKAT’s Large Area Synoptic Survey (MeerKLASS)"
+  arxiv: "2606.25955"
+
+- title: "Cosmology from Synergies Between SKAO Surveys and Gravitational Wave Observations"
+  arxiv: "2606.26011"
+
+- title: "HI Simulations for Cosmology with the SKA Observatory"
+  arxiv: "2606.25969"
+
+- title: "Tracing Large-scale Structure with the MeerKLASS On-the-Fly Survey: Angular Clustering of Radio Sources at 816 MHz"
+  arxiv: "2606.22432"
+
+- title: "Radio sirens: inferring 𝐻0 with binary black holes and neutral hydrogen in the era of the Einstein Telescope and the SKA Observatory"
+  arxiv: "2605.12606"
+
+- title: "Bayesian component separation and power spectrum estimation for 21 cm intensity mapping data cubes"
+  arxiv: "2604.26890"
+
+- title: "Revealing cosmological fluctuations in 21cm intensity maps with MeerKLASS: from maps to power spectra"
+  arxiv: "2510.27549"
+
+- title: "Emission line stacking of 21cm intensity maps with MeerKLASS: Inference pipeline and application to the L-band deep-field data"
+  arxiv: "2504.03908"
+
+- title: "Square Kilometre Array Science Data Challenge 3a: foreground removal for an EoR experiment"
+  arxiv: "2503.11740"
+
+- title: "Cosmology with ESO–SKAO Synergies"
+  arxiv: "2503.03915"
+
+- title: "CRAFTS for HI cosmology: I. data analysis and preliminary results"
+  arxiv: "2412.08173"
+
+- title: "Hydrogen intensity mapping with MeerKAT: Preserving cosmological signal by optimising contaminant separation"
+  arxiv: "2412.06750"
+
+- title: "MeerKLASS L-band deep-field intensity maps: entering the HI dominated regime"
+  arxiv: "2407.21626"
+
+- title: "Modeling the Nonlinear Power Spectrum in Low-redshift HI Intensity Mapping"
+  arxiv: "2407.02131"
+
+- title: "Radio Frequency Interference from Radio Navigation Satellite Systems: simulations and comparison to MeerKAT single-dish data"
+  arxiv: "2404.17908"
+
+- title: "Accurate Fourier-space statistics for line intensity mapping: Cartesian grid sampling without aliased power"
+  arxiv: "2312.07289"
+
+- title: "The foreground transfer function for HI intensity mapping signal reconstruction: MeerKLASS and precision cosmology applications"
+  arxiv: "2302.07034"
+
+- title: "MeerKLASS simulations: Mitigating 1/<em>f</em> noise for auto-correlation intensity mapping measurements"
+  arxiv: "2302.02683"
+
+- title: "HI intensity mapping with MeerKAT: power spectrum detection in cross-correlation with WiggleZ galaxies"
+  arxiv: "2206.01579"
+
+- title: "Detecting the power spectrum turnover with HI intensity mapping"
+  arxiv: "2202.13828"
+
+- title: "Baryon acoustic oscillations from HI intensity mapping: the importance of cross-correlations in the monopole and quadrupole"
+  arxiv: "2111.11347"
+
+- title: "Measurements of the diffuse Galactic synchrotron spectral index and curvature from MeerKLASS pilot data"
+  arxiv: "2111.08517"
+
+- title: "SKAO HI Intensity Mapping: Blind Foreground Subtraction Challenge"
+  arxiv: "2107.10814"
+
+- title: "Gaussian Process Regression for foreground removal in HI intensity mapping experiments"
+  arxiv: "2105.12665"
+
+- title: "HI intensity mapping correlation function from UNIT simulations: BAO and observationally induced anisotropy"
+  arxiv: "2105.10454"
+
+- title: "The HI intensity mapping bispectrum including observational effects"
+  arxiv: "2102.11153"
+
+- title: "HI constraints from the cross-correlation of eBOSS galaxies and Green Bank Telescope intensity maps"
+  arxiv: "2102.04946"
+
+- title: "HI intensity mapping with MeerKAT: Calibration pipeline for multi-dish autocorrelation observations"
+  arxiv: "2011.13789"
+
+- title: "21cm foregrounds and polarization leakage: a user’s guide on cleaning and mitigation strategies"
+  arxiv: "2010.02907"
+
+- title: "Multipole expansion for HI intensity mapping experiments: unbiased parameter estimation"
+  arxiv: "2008.12102"
+
+- title: "The degeneracy between primordial non-Gaussianity and foregrounds in 21cm intensity mapping experiments"
+  arxiv: "2007.12126"
+
+- title: "Multipole expansion for HI intensity mapping experiments: simulations and modelling"
+  arxiv: "2002.05626"
+
+- title: "Impact of Foregrounds on HI Intensity Mapping Cross-Correlations with Optical Surveys"
+  arxiv: "1904.01479"
+
+- title: "Cosmology with Phase 1 of the Square Kilometre Array; Red Book 2018: Technical specifications and performance forecasts"
+  arxiv: "1811.02743"
+
+- title: "HI Intensity Mapping for Clustering-Based Redshift Estimation"
+  arxiv: "1805.04498"
+
+- title: "Observational selection biases in time-delay strong lensing and their impact on cosmography"
+  arxiv: "1605.08341"

@@ -1,0 +1,7 @@
+<ul>
+  {% for item in site.nav %}<li{% if item.children and include.subpages %} class="has-children"{% endif %}><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title | escape }}</a>{% if item.children and include.subpages %}
+    <ul>
+      {% for c in item.children %}<li><a href="{{ c.url | relative_url }}"{% if page.url == c.url %} aria-current="page"{% endif %}>{{ c.title | escape }}</a></li>
+      {% endfor %}</ul>
+  {% endif %}</li>
+  {% endfor %}</ul>
